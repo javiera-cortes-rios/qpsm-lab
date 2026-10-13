@@ -14,7 +14,8 @@ Javiera is a pharmacist and PhD in Engineering Sciences whose work combines quan
 
 ## Students and trainees
 
-Coming soon.
+- María José Alegria Pérez
+- José Luis Mendoza Reyes
 
 ## Collaborators
 
@@ -51,3 +52,5 @@ Coming soon.
 
 - **Ramón Hermida**  
   Universidad de Vigo, Spain
+  
+  
