@@ -16,15 +16,13 @@ Javiera is a pharmacist and PhD in Engineering Sciences whose work combines quan
 
 - María José Alegria Pérez
 - José Luis Mendoza Reyes
+- Francisca Alejandra Kostak Herrera
 
 ## Collaborators
 
 ### Pontificia Universidad Católica de Chile
 
 - **Camilo López-Alarcón**  
-  Faculty of Chemistry and Pharmacy
-
-- **Angélica Fierro**  
   Faculty of Chemistry and Pharmacy
 
 - **Mario Faúndez**  
@@ -35,9 +33,6 @@ Javiera is a pharmacist and PhD in Engineering Sciences whose work combines quan
 
 - **Francisco Sahli**  
   Institute for Biological and Medical Engineering
-
-- **Pedro Saa**  
-  Faculty of Engineering
 
 ### International collaborators
 
