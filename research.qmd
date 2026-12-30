@@ -86,15 +86,15 @@ Our research is supported by the following grants:
 
 - **AVANZA UC Grant #AV26231** (2027–2028)  
   *Inferring Latent Antibiotic Sensitivity Distributions for Predictive Treatment Sequencing*  
-  Javiera Cortés, Lead Principal Investigator
+  Javiera Cortés, Lead Principal Investigator (IR)
 
 - **AVANZA UC Grant #AV26246** (2027–2028)  
   *Functional Modulation of Antarctic P. prosekii Glucose-6-Phosphate Dehydrogenase as a Metabolic Strategy for Antimicrobial Purposes*  
-  Javiera Cortés, Principal Investigator
+  Javiera Cortés, Principal Investigator (IP)
 
 - **FONDECYT Grant #3260224** (2026–2029)  
   *New Insights into the Activity of Human Glucose-6-Phosphate Dehydrogenase: Kinetic Models as Tools to Understand Modulation by Its Substrate, Cofactor and Peroxyl Radicals*  
-  Javiera Cortés, Lead Principal Investigator
+  Javiera Cortés, Lead Principal Investigator (IR)
 
 - **Academic Insertion Project (Proyecto de Inserción Académica)** (2026–2029)  
   Pontificia Universidad Católica de Chile
